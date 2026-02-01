@@ -1,0 +1,19 @@
+# Go
+*.exe
+*.test
+*.out
+
+# Build artifacts
+/build/
+/dist/
+*.bin
+
+# Docker
+*.tar
+
+# OS junk
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
